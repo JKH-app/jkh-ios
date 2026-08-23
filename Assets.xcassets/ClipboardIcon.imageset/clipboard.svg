@@ -1,0 +1,12 @@
+<svg width="127" height="143" viewBox="0 0 127 143" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M108.5 97H112.5H108.5ZM86 119.5V123.5V119.5ZM18.5 38H14.5H18.5ZM41 15.5V11.5V15.5ZM49 15.5H53V11.5H49V15.5ZM49 25H45V29H49V25ZM79 25V29H83V25H79ZM79 15.5V11.5H75V15.5H79ZM86 15.5V19.5C96.2173 19.5 104.5 27.7827 104.5 38H108.5H112.5C112.5 23.3645 100.636 11.5 86 11.5V15.5ZM108.5 38H104.5V97H108.5H112.5V38H108.5ZM108.5 97H104.5C104.5 107.217 96.2173 115.5 86 115.5V119.5V123.5C100.636 123.5 112.5 111.636 112.5 97H108.5ZM86 119.5V115.5H41V119.5V123.5H86V119.5ZM41 119.5V115.5C30.7827 115.5 22.5 107.217 22.5 97H18.5H14.5C14.5 111.636 26.3645 123.5 41 123.5V119.5ZM18.5 97H22.5V38H18.5H14.5V97H18.5ZM18.5 38H22.5C22.5 27.7827 30.7827 19.5 41 19.5V15.5V11.5C26.3645 11.5 14.5 23.3645 14.5 38H18.5ZM41 15.5V19.5H49V15.5V11.5H41V15.5ZM49 15.5H45V25H49H53V15.5H49ZM49 25V29H79V25V21H49V25ZM79 25H83V15.5H79H75V25H79ZM79 15.5V19.5H86V15.5V11.5H79V15.5Z" fill="#888DA0"/>
+<rect x="44" y="6" width="40" height="22" rx="9" fill="white" stroke="#1C274C" stroke-width="8"/>
+<line x1="40" y1="42" x2="41" y2="42" stroke="black" stroke-width="6" stroke-linecap="round"/>
+<line x1="40" y1="60" x2="41" y2="60" stroke="black" stroke-width="6" stroke-linecap="round"/>
+<line x1="40" y1="79" x2="41" y2="79" stroke="black" stroke-width="6" stroke-linecap="round"/>
+<line x1="40" y1="97" x2="41" y2="97" stroke="black" stroke-width="6" stroke-linecap="round"/>
+<line x1="53" y1="42" x2="88" y2="42" stroke="black" stroke-width="6" stroke-linecap="round"/>
+<line x1="53" y1="60" x2="77" y2="60" stroke="black" stroke-width="6" stroke-linecap="round"/>
+<line x1="53" y1="79" x2="92" y2="79" stroke="black" stroke-width="6" stroke-linecap="round"/>
+<line x1="53" y1="97" x2="82" y2="97" stroke="black" stroke-width="6" stroke-linecap="round"/>
+</svg>
